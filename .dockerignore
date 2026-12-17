@@ -1,0 +1,9 @@
+.git
+.idea
+.vscode
+.next
+node_modules
+.env*
+!.env.example
+*.log
+*.tsbuildinfo
